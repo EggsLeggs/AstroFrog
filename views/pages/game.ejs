@@ -1,0 +1,39 @@
+<%- include('../partials/header', {title: 'AstroFrog | Play', cssFiles: ['Play.css']}) %>
+<div id="container-body">
+    <%- include('../partials/navbar') %>
+    <div id="master-game-div" class="size-to-page" data-isLoggedIn="<%= isLoggedIn %>">
+        <div id="stats-div">
+            <div id="friends-div" class="sidebar-div">
+                <div class="header-div">
+                    <h2>Friends</h2>
+                </div>
+                <div id="friends-list" class="size-to-page list-div">
+                    <ul id="friends-ul" class="no-bullets">
+                    </ul>
+                </div>
+            </div>
+            
+            <div id="items-div" class="sidebar-div">
+                <div class="header-div">
+                    <h2>Items</h2>
+                </div>
+                <div id="items-list" class="size-to-page list-div">
+                    <ul id="items-ul" class="no-bullets">
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div id="game-div" class="center-vertical ">
+            <div class="center-horizontal">
+                <div id="game-text">Text Is Loading</div>
+                <div id="game-buttons">
+                    <button class="game-button" type="button">Option 1 Loading</button>
+                    <button class="game-button" type="button">Option 2 Loading</button>
+                    <button class="game-button" type="button">Option 3 Loading</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <audio id="my_audio" src="/music/Ghostrifter-Official-Departure.mp3" loop="loop" muted="muted"></audio>
+</div>
+<%- include('../partials/footer', {jsFiles: ['audio.js', 'play.js']}) %>

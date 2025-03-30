@@ -1,0 +1,29 @@
+<h1 style="color: var(--inverted-text)">Sign In</h1>
+<hr class="solid">
+
+<form action="/api/auth/signin" method="post" style="display:flex; flex-direction:column;">
+    <h2>
+        Email
+        <% if(errors === 'User Not Found'){ %>
+            <p class="errorMsg">⚠ <%= errors %> ⚠</p>
+        <% } %>
+    </h2>
+    <label class="email-label">
+        <input id="email-input" type="email" name="email" placeholder="example@mail.com" onkeyup="isEmpty()">
+    </label>
+    <h2>
+        Password
+        <% if(errors === 'Invalid Password'){ %>
+            <p class="errorMsg">⚠ <%= errors %> ⚠</p>
+        <% } %>
+    </h2>
+    <label class="password-label">
+        <input id="password-input" type="password" name="password" placeholder="●●●●●●●●●●●●" onkeyup="isEmpty()">
+    </label>
+    <button id="btn" type="submit" class="inverted-button" disabled>Sign In</button>
+</form>
+
+<hr class="solid">
+<p style="color: var(--inverted-text)">Don't have an account?<br>
+    <a href="/authentication?loginmethod=signup">Sign up</a>
+</p>

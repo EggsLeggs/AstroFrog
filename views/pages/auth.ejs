@@ -1,0 +1,19 @@
+<%- include('../partials/header', {title: 'AstroFrog | Authentication', cssFiles: ['auth.css']}) %>
+<div id="container-body" class="max-page-size" style="width:100vw; height:100vh">
+    <%- include('../partials/navbar') %>
+    <div class="center-box">
+        <div id="form-box" data-loginmethod="<%= loginMethod %>">
+            <div id="inner-container">
+                <% switch (loginMethod) {
+                    case 'signup': %>
+                <%- include('../partials/signup') %>
+                <% break; 
+                    default:  %>
+                <%- include('../partials/signin') %>
+                <% break;
+                    } %>
+            </div>
+        </div>
+    </div>
+</div>
+<%- include('../partials/footer', {jsFiles: ['authForm.js']}) %>

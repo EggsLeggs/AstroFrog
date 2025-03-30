@@ -1,0 +1,82 @@
+<%- include('../partials/header', {title: 'AstroFrog | Profile', cssFiles: ['Profile.css']}) %>
+    <%- include('../partials/navbar') %>
+    <div id="top-box"><div id="user-section">
+        <div id="profile-image-div"><svg class="unselectable">
+            <use href="/images/profile-icon.svg#whole-thing"></use>
+        </svg></div>
+        <div id="profile-text-div">
+            <h1 id="username-text" style="margin: 0px">username</h1>
+            <p id="percent-complete-text" class="percent-highlight" style="margin: 0px">x% completed</p>
+        </div>
+    </div></div>
+    <form method="post" action="/api/auth/signout">
+        <button type="submit" id="signout-button">
+            <svg id="intro-image" class="unselectable">
+                <use href="/images/icons/signout.svg#whole-thing"></use>
+            </svg>
+            Sign Out
+        </button>
+    </form>
+    <div id="overview-box">
+        <div class="item">
+            <p id="overview-nodes-text" class="overview-value">x</p>
+            <p>Nodes</p>
+        </div>
+        <div class="item">
+            <p id="overview-friends-text" class="overview-value">x</p>
+            <p>Friends</p>
+        </div>
+        <div class="item">
+            <p id="overview-items-text" class="overview-value">x</p>
+            <p>Items</p>
+        </div>
+    </div>
+    <div id="bottom-box">
+        <div id="button-box">
+            <div class="button-container">
+                <button type="button" id="earth-button" class ="small-btn" onclick="updatePlanetInfo('earth')">
+                    <div class="content">
+                        <svg>
+                            <use href="/images/icons/earth.svg#planet"></use>
+                        </svg>
+                    </div>
+                </button>
+                <button type="button" id="moon-button" class ="small-btn" onclick="updatePlanetInfo('moon')">
+                    <div class="content">
+                        <svg>
+                            <use href="/images/icons/moon.svg#planet"></use>
+                        </svg>
+                    </div>
+                </button>
+            </div>
+            <div class="button-container">
+                <button type="button" id="mars-button" class ="small-btn" onclick="updatePlanetInfo('mars')">
+                    <div class="content">
+                        <svg>
+                            <use href="/images/icons/mars.svg#planet"></use>
+                        </svg>
+                    </div></button>
+                <button type="button" id="saturn-button" class ="small-btn" onclick="updatePlanetInfo('saturn')">
+                    <div class="content">
+                        <svg>
+                            <use href="/images/icons/saturn.svg#planet"></use>
+                        </svg>
+                    </div></button>
+            </div>
+        </div>
+        <div id="second" style="padding: 1%">
+            <h2 id='planet-name-text' style="margin: 0px; font-size: 200%;">LocationName</h2>
+            <p id='planet-percentage-text' class = "percent-highlight" style="margin: 0px; margin-bottom: 3%;">x% completed</p>
+            <table>
+                <tr>
+                    <td><p id='planet-nodes-text' class='enlarge-value'>x/x</p><p> Nodes</p></td>
+                    <td><p id='planet-friends-text' class='enlarge-value'>x/x</p><p> Friends</p></td>
+                </tr>
+                <tr>
+                    <td><p id='planet-items-text' class='enlarge-value'>x/x</p><p> Items</p></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</div>
+<%- include('../partials/footer', {jsFiles: ['profile.js']}) %>

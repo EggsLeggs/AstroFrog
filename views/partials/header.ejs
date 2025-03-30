@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="styles/styles.css" rel='stylesheet' type='text/css'/>
+    <% for (file of cssFiles) { %>
+        <link href='styles/<%= file %>' rel='stylesheet' type='text/css'/>
+    <% } %>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images/loc-moon.svg">
+    <title><%= title %></title>
+</head>
+<body>

@@ -1,0 +1,94 @@
+<%- include('../partials/header', {title: 'AstroFrog', cssFiles: ['Home.css']}) %>
+<div class="max-page-size">
+    <%- include('../partials/navbar') %>
+    <div id="intro-box" class="center-horizontal inverted-div">
+        <h1 id="intro-title">
+            What Will The Frog Find Next<mark class="highlight">?</mark>
+        </h1>
+        <p id="intro-favour">
+            A text-based adventure game, based on a <i>totally real</i> story of a frog's
+            journey to infinity and beyond
+        </p>
+        <div>
+            <a href="play"><button id="intro-button" class="inverted-button">Take Off!</button></a>
+            <button class="share-btn">Share →</button>
+        </div>
+        <svg id="intro-image" class="unselectable">
+            <use href="/images/misc-olivianaut.svg#whole-thing"></use>
+        </svg>
+    </div>
+    <div id="game-stats-box">
+        <div class="item">
+            <p id="nodes-stat" class="stat-text">x</p>
+            <p>Nodes Completed</p>
+        </div>
+        <div class="item">
+            <p id="players-stat" class="stat-text">x</p>
+            <p>Players</p>
+        </div>
+        <div class="item">
+            <p id="friends-stat" class="stat-text">x</p>
+            <p>Friends Made</p>
+        </div>
+    </div>
+    <div class="info-parent">
+        <div id="about-section" class="info-child">
+            <h2>About Astro<mark class="highlight">Frog</mark></h2>
+            <p>
+                An original text based adventure game based in an alternate universe where amphibians and fish
+                roam freely. Take flight and experience the galaxy through the eyes of a friendly frog and discover
+                new companions residing on planets. Maybe even make some friends along the way!
+                <br /><br />
+                AstroFrog was developed by Hayden (40552900) for Edinburgh Napier University's Web Technologies
+                module.
+            </p>
+            <a href="play"><button type="button">Play</button></a>
+        </div>
+        <div id="todo-section" class="info-child inverted-div">
+            <table border='0'>
+                <tr>
+                    <td rowspan="2">1</td>
+                    <td>
+                        <h3>
+                            Explore Space
+                        </h3>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Take a trip into space and discover a host of planets waiting to explored.
+                    </td>
+                </tr>
+                <tr>
+                    <td rowspan="2">2</td>
+                    <td>
+                        <h3>
+                            Collect Items
+                        </h3>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Keep an eye out for new items on your travels, you never know what situations
+                        you may find yourself in.
+                    </td>
+                </tr>
+                <tr>
+                    <td rowspan="2">3</td>
+                    <td>
+                        <h3>
+                            Find Friends
+                        </h3>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        We aren't alone out here, maybe there are other friendly travellers willing to
+                        lend an ear.
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</div>
+<%- include('../partials/footer', {jsFiles: ['shareButton.js', 'home.js']}) %>

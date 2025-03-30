@@ -1,0 +1,22 @@
+<%- include('../partials/header', {title: 'AstroFrog | Error', cssFiles: ['error.css']}) %>
+<section class='error-page'>
+    <%if(errorCode) { %>
+        <h1><%= errorCode %></h1>
+        <% switch (errorCode) {
+        case '404': %>
+            <p>Sorry. We can't find what you're looking for, click
+                <a onclick="history.back()">here</a>
+                to go back to your last page.
+            </p>
+            <% break; 
+        default:  %>
+            <p>Sorry. An unusual error occured.</p>
+            <% break;
+        } %>
+    <% } else{ %>  
+        <h1>Error</h1>
+        <p>Sorry. An unknown error occured.</p>
+    <% } %>
+    <a href="/home"><button>Return to homepage</button></a>
+</section>
+<%- include('../partials/footer', {jsFiles: []}) %>

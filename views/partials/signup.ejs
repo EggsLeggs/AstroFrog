@@ -1,0 +1,45 @@
+<h1 style="color: var(--inverted-text)">Sign Up</h1>
+<hr class="solid">
+
+<form action="/api/auth/signup" method="post" style="display:flex; flex-direction:column;">
+    <h2>
+        Username
+        <% switch (errors) {
+            case 'Username Already Taken':
+            case 'Username Field Is Empty': %>
+                <p class="errorMsg">⚠ <%= errors %> ⚠</p>
+        <% } %>
+    </h2>
+    <label class="username-label">
+        <input id="username-input" type="text" name="username" placeholder="enter username" onkeyup="isEmpty()">
+    </label>
+    <h2>
+        Email
+        <% switch (errors) {
+            case 'Email Already Signed Up':
+            case 'Email Field Is Empty': 
+            case 'Invalid Email Address': %>
+                <p class="errorMsg">⚠ <%= errors %> ⚠</p>
+        <% } %>
+    </h2>
+    <label class="email-label">
+        <input id="email-input" type="email" name="email" placeholder="example@mail.com" onkeyup="isEmpty()">
+    </label>
+    <h2>
+        Password
+        <% switch (errors) {
+            case 'Password Is Less Than 12 Characters':
+            case 'Password Field Is Empty': %>
+                <p class="errorMsg">⚠ <%= errors %> ⚠</p>
+        <% } %>
+    </h2>
+    <label class="password-label">
+        <input id="password-input" type="password" name="password" placeholder="at least 12 characters" onkeyup="isEmpty()">
+    </label>
+    <button id="btn" type="submit" class="inverted-button" disabled>Sign Up</button>
+</form>
+
+<hr class="solid">
+<p style="color: var(--inverted-text)">Already have an account?<br>
+    <a href="/authentication?loginmethod=signin">Sign in</a>
+</p>
