@@ -11,7 +11,7 @@
   "author": "Hayden B (40552900)",
   "license": "ISC",
   "dependencies": {
-    "bcrypt": "^5.0.1",
+    "bcrypt": "^6.0.0",
     "cookie-session": "^2.0.0",
     "ejs": "^3.1.8",
     "express": "^4.18.1",
